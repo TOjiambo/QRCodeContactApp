@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "155599230628",
+    "project_id": "qr-code-64e01",
+    "storage_bucket": "qr-code-64e01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:155599230628:android:71a7161bcf075aa763f831",
+        "android_client_info": {
+          "package_name": "com.example.qrcodecontactapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "155599230628-jp2fbldeh07v1lctaet9bdokcgmhnpqh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.qrcodecontactapp",
+            "certificate_hash": "93f2fc79ed103cfe0f3cec47e92e015cec2d5f20"
+          }
+        },
+        {
+          "client_id": "155599230628-dlhrr0io8q59h25p869iqrfv422lk1g6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD62WSJfIMjsQJS4y_PdsSN-yBz49SqSyI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "155599230628-dlhrr0io8q59h25p869iqrfv422lk1g6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
